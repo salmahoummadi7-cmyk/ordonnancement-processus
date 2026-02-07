@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ordonnancement des processus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ordonnancement des processus</h1>
+
+  <h2>Saisie des processus</h2>
+  <div id="processus-container">
+    <div class="processus">
+      <input type="text" placeholder="Nom" class="nom">
+      <input type="number" placeholder="CPU" class="cpu">
+      <input type="number" placeholder="Arrivée" class="arrivee">
+      <input type="number" placeholder="Priorité" class="priorite">
+    </div>
+  </div>
+  <button onclick="ajouterProcessus()">Ajouter un processus</button>
+
+  <h2>Algorithme</h2>
+  <select id="algo">
+    <option value="FCFS">FCFS</option>
+    <option value="SJF">SJF</option>
+    <option value="RR">Round Robin</option>
+    <option value="Priority">Priority</option>
+  </select>
+  <label>
+    <input type="checkbox" id="preemptif"> Préemptif
+  </label>
+  <input type="number" id="quantum" placeholder="Quantum (RR seulement)">
+  <button onclick="executerOrdonnancement()">Exécuter</button>
+
+  <h2>Diagramme de Gantt</h2>
+  <div id="gantt"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

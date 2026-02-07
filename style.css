@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#processus-container .processus {
+  margin-bottom: 10px;
+}
+
+#processus-container input {
+  width: 100px;
+  margin-right: 5px;
+}
+
+#gantt {
+  display: flex;
+  gap: 5px;
+  margin-top: 20px;
+}
+
+.bloc {
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: 1px solid black;
+  text-align: center;
+}
+
